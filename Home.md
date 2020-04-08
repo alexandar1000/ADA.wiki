@@ -10,7 +10,7 @@ Before being able to see the analysis of a particular project, a user needs to e
 Basic interactions: 
 * **Navigation**: Using the side menu, the user can go over the previous analysis of other projects by clicking on the owner, repository, branch and then snapshot. Once the user made a selection, the entire hierarchy shall get highlighted to denote the currently viewed snapshot. 
 
-[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/3.png|alt=sidenav width=200]]
+[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/3.png|alt=sidenav width=200 height=20]]
 
 * **Graph**: The graph canvas supports fundamental interactions such as node and edge selection, movement and highlighting. When a node or edge is selected, the `Element Insight` menu displays the information about the choice such as package and invocations. There are also more complex features that reside in the `Graph Menu` component, such as:
 
