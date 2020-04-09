@@ -9,7 +9,7 @@ The menu contains five different options, these are as follows:
 * Grid - Grid of nodes
 * Random - Random placement of the nodes
 * Dougnut - Circle layout which places the slected nodes inside of the circle so that relations can be more easily observed
-* Fcose - Force-Directed Graph which depicts the classes with high number of connections by placing them closer together; this is useful for visualising coupling by adjusting the node density in an area
+* Fcose - Force-Directed Graph which depicts the classes with high number of connections by placing them closer together; this is useful for visualising coupling by adjusting the node density in an area. It is worth noting that computing this layout is expensive, hence possibly taking noticeable time for larger projects (roughly >250 classes)
 
 ## Metrics
 Metrics in the graph are divided into normalised and non-normalised. The represent the actual state of the coupling, and the overall coupling computed by combining all values. We call these groups of metrics non-normalised and normalised, respectively.
