@@ -1,5 +1,5 @@
 # Endpoints
-The endpoints supported by the project are dscribed in this section.
+The endpoints supported by the project are dscribed in this section. It is worth noting that most of the endpoints are POST mappings. The reason behind this is that POST request are not cached by the browser, as compared to the GET requests. If this was not a case, the caching could result in unneccessary calls being made by the browsers.
 
 ## Repository Analyser
 ### `api/v1/analyser` - POST
