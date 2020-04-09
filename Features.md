@@ -36,17 +36,18 @@ The menu allows for four options which adjust the representation of the informat
 ## Scaling
 As it is not easy and error-proof to automatically set the spacing between the nodes, there exists a slider to `Adjust Spacing Factor` which adjusts the space between the nodes.
 
-# Queryin
+## Queryin
+Finally, classes (nodes) can be queried independently, or entire packages can be searched for which the result is colour coded classes based on the packages they pertain to. By default, the queriying by package will display only the direct containing classes of the package, but if the `See classes from offsprings` checkbox is selected, this will also include the containing classes of all offspring packages of the queried package.
+
+## Rset Buttons
+For the reseting of the view, there exist two buttons:
+* `Reset Layout` - Resets the layout to the default state, or places the nodes inside in the case of the doughnut layout
+* `Fit to View` - Fits all of the elements of the graph to the view by zooming out, thus not affecting the arrangement of the elements.
 
 
-# Rset Buttons
-
-
-
-# Multiselect
-
-
-# Menu Query
+# Side-Menu Information
+The side menu bolds the snapshot at whch the user is currently. There exist the possibility for queriying based on the owner/orgaisation name, as well for refreshing the structure of the tree inside it. 
 
 
 # Element Insight
+This component provides insight in the selected nodes and edges. It alsosupports multiple entries being selected at a same time, either because of a multi-select or a query.
