@@ -1,16 +1,16 @@
 # User Guide
 The ADA project contains several features capable of providing a thorough insight into the level of coupling, or interconnectivity between the components of a product. Here we try to give a more readable, pleasant and user-friendly experience into the different usages of ADA.
 
-[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/1.png| alt=landing]]
+[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/new/new-dashboard.png| alt=landing]]
 
 Before being able to see the analysis of a particular project, a user needs to enter the GitHub URL of a project together with the desired branch. By pressing on the "Analyse" button, the application redirects the user to the page where the final analysis shall be presented after the computation has finalised. 
 
-[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/2.png|alt=dashboard]]
+[[https://github.com/alexandar1000/ADA/blob/master/wiki-images/new/new-graph.png|alt=dashboard]]
 
 Basic interactions: 
 * **Navigation**: Using the side menu, the user can go over the previous analysis of other projects by clicking on the owner, repository, branch and then snapshot. Once the user made a selection, the entire hierarchy shall get highlighted to denote the currently viewed snapshot. 
 
-<img src="https://github.com/alexandar1000/ADA/blob/master/wiki-images/3.png" width="30%">
+<img src="https://github.com/alexandar1000/ADA/blob/master/wiki-images/new/new-dash-sidemenu.png">
 
 * **Graph**: The graph canvas supports fundamental interactions such as node and edge selection, movement and highlighting. When a node or edge is selected, the `Element Insight` menu displays the information about the choice such as package and invocations. There are also more complex features that reside in the `Graph Menu` component, such as:
 
