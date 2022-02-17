@@ -46,7 +46,7 @@ For the resetting of the view, there exist two buttons:
 
 
 # Side-Menu Information
-The side menu bolds the snapshot at which the user is currently. There exist the possibility for querying based on the owner/organisation name, as well for refreshing the structure of the tree inside it. 
+The side menu bolds the snapshot at which the user is currently. There exist the possibility for querying based on the owner/organization name, as well for refreshing the structure of the tree inside it. 
 
 
 # Element Insight
