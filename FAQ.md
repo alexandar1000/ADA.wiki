@@ -13,4 +13,4 @@ The class or package name might not exist or contain a typo.
 
 **4. Why are all the edges green?**
 
-Green would imply that the metrics are around the 0 value, and thus if the classes express low values in terms of a metric the edges would denote that colour.
+Green would imply that the metrics are around the 0 value, and thus if the classes express low values in terms of a metric the edges would denote that color.
